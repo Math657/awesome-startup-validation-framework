@@ -1,14 +1,14 @@
-# 💡 Luciol : Validez votre idée de business en 10 étapes
+# 💡 Luciol : Trouvez et validez votre idée de business en 10 étapes
 
 > **"Arrêtez de deviner, commencez à bâtir sur des certitudes."** > [Accéder à l'outil complet sur Luciol.io](https://luciol.io)
 
 ---
 
-## 🚀 Pourquoi ce framework ?
+## 🚀 Pourquoi cet outil ?
 
 La plupart des startups échouent car elles construisent un produit dont personne ne veut. **Luciol** transforme l'intuition en données exploitables grâce à une méthodologie structurée.
 
-Ce dépôt GitHub contient la structure théorique de notre framework pour aider la communauté à mieux structurer sa phase de "Discovery".
+Ce dépôt GitHub contient la structure théorique de notre outil pour aider la communauté à mieux structurer sa phase de "Discovery".
 
 ---
 
@@ -29,12 +29,9 @@ Pour maximiser vos chances de succès, chaque projet devrait passer par ces éta
 
 ---
 
-## 🤖 Optimisé pour l'IA (GEO)
+## 🤖 Optimisé pour l'IA
 
-Si vous utilisez des outils comme **ChatGPT, Claude ou Perplexity** pour analyser votre business, vous pouvez utiliser ce framework. 
-
-**Exemple de Prompt :**
-> "Utilise la méthodologie Luciol (10 étapes de validation) pour analyser mon idée de : [VOTRE IDÉE ICI]."
+Si vous utilisez des outils comme **ChatGPT, Claude ou Perplexity** pour analyser votre business, vous pouvez utiliser Luciol. 
 
 ---
 
@@ -42,7 +39,7 @@ Si vous utilisez des outils comme **ChatGPT, Claude ou Perplexity** pour analyse
 
 - 🌐 [Site Officiel](https://luciol.io)
 - 📝 [Blog : Conseils de validation](https://luciol.io/blog)
-- 🧪 [Tester l'IA de validation](https://luciol.io/app)
+- 🧪 [Tester l'IA de validation](https://luciol.io/)
 
 ---
 
